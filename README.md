@@ -10,3 +10,4 @@ A clean and responsive Spotify music player interface built using **HTML5** and 
 ## 🛠️ Technologies Used
 - HTML5
 - CSS3
+- JavaScript
