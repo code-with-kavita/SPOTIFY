@@ -89,6 +89,10 @@ nav ul li{
     text-align: center;
 }
 
+.songItemContainer{
+    margin-top: 74px;
+}
+
 
 .songItem{
     height: 50px;
@@ -99,10 +103,20 @@ nav ul li{
     margin: 12px 0;
     justify-content: space-between;
     align-items: center;
+    border-radius: 34px;
 }
 
 .songItem img{
     width: 40px;
     margin: 0 15px 0;
     height: 43px;
+    border-radius: 34px;
+}
+
+.timestamp{
+    margin:0 23px ;
+}
+
+.timestamp i {
+    cursor: pointer;
 }
