@@ -8,13 +8,13 @@ let myProgressBar = document.getElementById('myProgressBar');
 let gif = document.getElementById('gif');
 
 let songs =[
-    {songName:"Tera-Hone-laga-hoon", filePath:"song/1.mp3", coverPath: "covers/1.jpg"},
-    {songName:"Tera-Hone-laga-hoon", filePath:"song/1.mp3", coverPath: "covers/1.jpg"},
-    {songName:"Tera-Hone-laga-hoon", filePath:"song/1.mp3", coverPath: "covers/1.jpg"},
-    {songName:"Tera-Hone-laga-hoon", filePath:"song/1.mp3", coverPath: "covers/1.jpg"},
-    {songName:"Tera-Hone-laga-hoon", filePath:"song/1.mp3", coverPath: "covers/1.jpg"},
-    {songName:"Tera-Hone-laga-hoon", filePath:"song/1.mp3", coverPath: "covers/1.jpg"},
-    {songName:"Tera-Hone-laga-hoon", filePath:"song/1.mp3", coverPath: "covers/1.jpg"},
+    {songName:"Tera-Hone-laga-hoon", filePath:"songs/1.mp3", coverPath: "covers/1.jpg"},
+    {songName:"Tera-Hone-laga-hoon", filePath:"songs/2.mp3", coverPath: "covers/1.jpg"},
+    {songName:"Tera-Hone-laga-hoon", filePath:"songs/3.mp3", coverPath: "covers/1.jpg"},
+    {songName:"Tera-Hone-laga-hoon", filePath:"songs/4.mp3", coverPath: "covers/1.jpg"},
+    {songName:"Tera-Hone-laga-hoon", filePath:"songs/5.mp3", coverPath: "covers/1.jpg"},
+    {songName:"Tera-Hone-laga-hoon", filePath:"songs/6.mp3", coverPath: "covers/1.jpg"},
+    {songName:"Tera-Hone-laga-hoon", filePath:"songs/7.mp3", coverPath: "covers/1.jpg"},
     
 ]
        
@@ -41,4 +41,9 @@ audioElement.addEventListener('timeupdate', ()=> {
     progress = parseInt((audioElement.currentTime/audioElement.duration)*100);
     console.log(progress);
     myProgressBar.value = progress;
+})
+
+
+myProgressBar.addEventListener('change', ()=>{
+    audioElement.currentTime = myProgressBar.value * audioElement.duration/100;
 })
