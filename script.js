@@ -7,13 +7,13 @@ let masterPlay = document.getElementById('masterPlay');
 let myProgressBar = document.getElementById('myProgressBar');
 
 let songs =[
-    {songName:"Tera-Hone-laga-hoon", filePath:"", coverPath: ""},
-    {songName:"Tera-Hone-laga-hoon", filePath:"", coverPath: ""},
-    {songName:"Tera-Hone-laga-hoon", filePath:"", coverPath: ""},
-    {songName:"Tera-Hone-laga-hoon", filePath:"", coverPath: ""},
-    {songName:"Tera-Hone-laga-hoon", filePath:"", coverPath: ""},
-    {songName:"Tera-Hone-laga-hoon", filePath:"", coverPath: ""},
-    {songName:"Tera-Hone-laga-hoon", filePath:"", coverPath: ""},
+    {songName:"Tera-Hone-laga-hoon", filePath:"song/1.mp3", coverPath: "covers/1.jpg"},
+    {songName:"Tera-Hone-laga-hoon", filePath:"song/1.mp3", coverPath: "covers/1.jpg"},
+    {songName:"Tera-Hone-laga-hoon", filePath:"song/1.mp3", coverPath: "covers/1.jpg"},
+    {songName:"Tera-Hone-laga-hoon", filePath:"song/1.mp3", coverPath: "covers/1.jpg"},
+    {songName:"Tera-Hone-laga-hoon", filePath:"song/1.mp3", coverPath: "covers/1.jpg"},
+    {songName:"Tera-Hone-laga-hoon", filePath:"song/1.mp3", coverPath: "covers/1.jpg"},
+    {songName:"Tera-Hone-laga-hoon", filePath:"song/1.mp3", coverPath: "covers/1.jpg"},
     
 ]
        
