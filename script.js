@@ -6,17 +6,24 @@ let audioElement = new Audio("1.mp3");
 let masterPlay = document.getElementById('masterPlay');
 let myProgressBar = document.getElementById('myProgressBar');
 let gif = document.getElementById('gif');
+let songItems = document.getElementsByClassName('songItem');
 
 let songs =[
-    {songName:"Tera-Hone-laga-hoon", filePath:"songs/1.mp3", coverPath: "covers/1.jpg"},
-    {songName:"Tera-Hone-laga-hoon", filePath:"songs/2.mp3", coverPath: "covers/1.jpg"},
-    {songName:"Tera-Hone-laga-hoon", filePath:"songs/3.mp3", coverPath: "covers/1.jpg"},
-    {songName:"Tera-Hone-laga-hoon", filePath:"songs/4.mp3", coverPath: "covers/1.jpg"},
-    {songName:"Tera-Hone-laga-hoon", filePath:"songs/5.mp3", coverPath: "covers/1.jpg"},
-    {songName:"Tera-Hone-laga-hoon", filePath:"songs/6.mp3", coverPath: "covers/1.jpg"},
-    {songName:"Tera-Hone-laga-hoon", filePath:"songs/7.mp3", coverPath: "covers/1.jpg"},
+    {songName:"Tera-Hone-laga-hoon", filePath:"song/1.mp3", coverPath: "covers/1.jpg"},
+    {songName:"Tera-Hone-laga-hoon", filePath:"song/2.mp3", coverPath: "covers/1.jpg"},
+    {songName:"Tera-Hone-laga-hoon", filePath:"song/3.mp3", coverPath: "covers/1.jpg"},
+    {songName:"Tera-Hone-laga-hoon", filePath:"song/4.mp3", coverPath: "covers/1.jpg"},
+    {songName:"Tera-Hone-laga-hoon", filePath:"song/5.mp3", coverPath: "covers/1.jpg"},
+    {songName:"Tera-Hone-laga-hoon", filePath:"song/6.mp3", coverPath: "covers/1.jpg"},
+    {songName:"Tera-Hone-laga-hoon", filePath:"song/7.mp3", coverPath: "covers/1.jpg"},
     
 ]
+
+
+songItems.forEach((element)=>{
+    element.getElementByTagName
+
+})
        
 // Handle playpause click
 masterPlay.addEventListener('click', ()=>{
